@@ -39,7 +39,7 @@ export function SiteHeader() {
             width={36}
             height={36}
             decoding="async"
-            className="size-9 rounded-xl shadow-xs"
+            className="size-9 rounded-xl shadow-xs transition-transform duration-200 hover:scale-105 drop-shadow-sm"
           />
           <span className="tracking-tight">GTV Player</span>
           <span className="hidden xl:inline-flex items-center rounded-full border border-indigo-200 bg-indigo-50 px-2.5 py-0.5 text-[11px] font-semibold text-[#4F46E5]">

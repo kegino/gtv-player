@@ -18,7 +18,7 @@ export function SiteFooter() {
               height={36}
               loading="lazy"
               decoding="async"
-              className="size-9 rounded-xl shadow-xs"
+              className="size-9 rounded-xl shadow-xs transition-transform duration-200 hover:scale-105 drop-shadow-sm"
             />
             <span>GTV Player</span>
           </Link>
